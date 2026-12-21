@@ -5,7 +5,7 @@ import argparse
 def shipping(subtotal, remote=False):
     if subtotal < 0:
         raise ValueError("Subtotal must be positive or zero")
-    return 500
+    return 0 if subtotal >= 5000 else 500
 
 
 if __name__ == "__main__":
